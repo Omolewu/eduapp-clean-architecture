@@ -1,3 +1,5 @@
+# eduapp-clean-architecture
+Learners Course Registration System API usin Clean Architecture
 ﻿# EduApp
 
 EduApp is a simple learner course registration system built with ASP.NET Core using Clean Architecture principles.
@@ -30,4 +32,3 @@ Src/
 Tests/
  ├── EduApp.UnitTests
  └── EduApp.IntegrationTests
-``
